@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Ticketing System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Bus Ticket Booking System</h1>
+
+        <input type="text" id="name" placeholder="Enter Passenger Name">
+
+        <select id="destination">
+            <option value="">Select Destination</option>
+            <option value="Bhubaneswar">Bhubaneswar</option>
+            <option value="Cuttack">Cuttack</option>
+            <option value="Puri">Puri</option>
+            <option value="Rourkela">Rourkela</option>
+        </select>
+
+        <input type="number" id="seats" placeholder="Enter Number of Seats">
+
+        <button onclick="bookTicket()">
+            Book Ticket
+        </button>
+
+        <div id="ticket"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

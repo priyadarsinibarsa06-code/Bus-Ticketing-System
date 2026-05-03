@@ -1,0 +1,54 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #2193b0, #6dd5ed);
+}
+
+.container{
+    width:400px;
+    background:white;
+    margin:60px auto;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0px 0px 10px gray;
+}
+
+h1{
+    color:#333;
+    margin-bottom:20px;
+}
+
+input,
+select{
+    width:90%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:8px;
+    border:1px solid gray;
+    font-size:16px;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 20px;
+    background:green;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkgreen;
+}
+
+#ticket{
+    margin-top:25px;
+    background:#f1f1f1;
+    padding:15px;
+    border-radius:10px;
+    text-align:left;
+}
